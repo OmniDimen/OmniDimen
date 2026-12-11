@@ -4,7 +4,7 @@
 
 **OmniDimen** 是一款开放权重**情感特化**大语言模型，基于 Qwen、gpt-oss 等开源模型 LoRA 微调而来。
 
-> 因为关注度较低、缺乏训练资源，我们暂时决定止步于 2026 年 12 月 4 日。
+> 因为缺乏训练资源、且关注度较低，我们暂时决定止步于 2026 年 12 月 4 日。
 
 最终版本：[**OmniDimen-e**](https://huggingface.co/OmniDimen/OmniDimen-e)
 
